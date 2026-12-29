@@ -16,7 +16,7 @@
 <h1>Pulse keeps your Android in one city</h1>
 <p>Pulse gives your device a fixed test location near the city of your internet connection. It is free and needs no account.</p>
 <div class="pick"><a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.28/Digital-Random-Pulse-1.28.apk" data-steps="phone">Download for phone or tablet</a><a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.28/Digital-Random-Pulse-1.28.apk" data-steps="emulator">Download for PC emulator</a></div>
-<small>Pulse 1.28. Android 6 or newer. About 2 MB.</small>
+<small>Pulse <span class="v">1.28</span>. Android 6 or newer. About 2 MB.</small>
 </div>
 <div class="stage" role="img" aria-label="The Pulse screen with a fixed location in Chicago">
 <svg viewBox="0 0 900 900" fill="none" stroke="#fff" aria-hidden="true"><circle cx="450" cy="450" r="190" fill="#fff" fill-opacity=".10" stroke="none"/><circle cx="450" cy="450" r="290" fill="#fff" fill-opacity=".07" stroke="none"/><circle cx="450" cy="450" r="400" fill="#fff" fill-opacity=".05" stroke="none"/><circle cx="450" cy="450" r="290" stroke-opacity=".35" stroke-width="2"/><circle cx="450" cy="450" r="400" stroke-opacity=".22" stroke-width="2"/></svg>
@@ -50,7 +50,7 @@
 <h3>Phone or tablet</h3>
 <p>For a real Android device that you hold in your hand. You turn on a few permissions yourself. Root is not needed.</p>
 <a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.28/Digital-Random-Pulse-1.28.apk" data-steps="phone">Download for phone or tablet</a>
-<p class="got" role="status" hidden>Your download should start now. If you see no question from your browser, open its <b>Downloads</b> list. If it warns about the file, choose <b>Keep</b>. Still nothing? Get the .apk file from the <a href="https://github.com/digitalrandom2/pulse-download/releases/tag/v1.28">Pulse 1.28 page on GitHub</a>.</p>
+<p class="got" role="status" hidden>Your download should start now. If you see no question from your browser, open its <b>Downloads</b> list. If it warns about the file, choose <b>Keep</b>. Still nothing? Get the .apk file from the <a href="https://github.com/digitalrandom2/pulse-download/releases">list of versions on GitHub</a>.</p>
 <ol class="steps">
 <li><div><h4>Open the downloaded file</h4><p>If Android asks, allow your browser or file app to install apps. If you have Pulse 1.25 or older, uninstall it first.</p></div></li>
 <li><div><h4>Open Pulse and answer Android's questions</h4><p>They are about notifications, location and battery.</p></div></li>
@@ -63,7 +63,7 @@
 <h3>Emulator on a PC</h3>
 <p>For Android running in a window on your computer, such as LDPlayer or MuMu. With Root on, Pulse is made to set up its permissions by itself.</p>
 <a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.28/Digital-Random-Pulse-1.28.apk" data-steps="emulator">Download for emulator</a>
-<p class="got" role="status" hidden>Your download should start now. If you see no question from your browser, open its <b>Downloads</b> list. If it warns about the file, choose <b>Keep</b>. Still nothing? Get the .apk file from the <a href="https://github.com/digitalrandom2/pulse-download/releases/tag/v1.28">Pulse 1.28 page on GitHub</a>.</p>
+<p class="got" role="status" hidden>Your download should start now. If you see no question from your browser, open its <b>Downloads</b> list. If it warns about the file, choose <b>Keep</b>. Still nothing? Get the .apk file from the <a href="https://github.com/digitalrandom2/pulse-download/releases">list of versions on GitHub</a>.</p>
 <ol class="steps">
 <li><div><h4>Turn on Root in the emulator</h4><p>Open the emulator's settings, turn on <b>Root</b> and restart the emulator. Root gives an app full control of the emulator, so allow it only for apps you trust.</p></div></li>
 <li><div><h4>Install the downloaded file</h4><p>Drag it onto the emulator window, or use the emulator's <b>Install APK</b> button. If you have Pulse 1.25 or older, uninstall it first.</p></div></li>
@@ -83,7 +83,7 @@
 <details><summary>I downloaded with the other button</summary><p>That is fine. It is the same file, so you do not need to download it again. Follow the steps for your device.</p></details>
 <details><summary>How do I remove Pulse?</summary><p>Tap <b>Stop</b> in the notification and uninstall the app. In Developer options, set the mock location app to <b>Nothing</b>.</p></details>
 <details><summary>Where has it been tested?</summary><p>On a Samsung tablet with Android 13, and on Google's Android 9 and 14 test emulators. LDPlayer and MuMu have not been tested with this version. Other devices can behave differently.</p></details>
-<details><summary>How do I check that the file is real?</summary><p>Download Pulse only from this page. The SHA-256 of version 1.28 is<br><code>918f57f6b3fa2df5cbdb05fe534a51207867a0dde7effc33d16e939b07fc368d</code></p></details>
+<details><summary>How do I check that the file is real?</summary><p>Download Pulse only from this page. The SHA-256 of version <span class="v">1.28</span> is<br><code>918f57f6b3fa2df5cbdb05fe534a51207867a0dde7effc33d16e939b07fc368d</code></p></details>
 </div></section>
 </main>
 <footer class="band" style="padding-block:24px"><div class="in"><a href="privacy.html">Privacy</a><a href="https://github.com/digitalrandom2/pulse-download/issues">Report a problem</a><a href="https://github.com/digitalrandom2/pulse-download/releases">All versions</a></div></footer>
@@ -92,6 +92,17 @@
 document.querySelectorAll('[data-steps]').forEach(function(a){a.addEventListener('click',function(){
 var part=document.getElementById(a.dataset.steps);part.querySelector('.got').hidden=false;
 setTimeout(function(){part.scrollIntoView()},400)})})
+// AdHub decides if Pulse is offered and which file it is, as on digitalrandom2.github.io. Without an answer the page stays as it is.
+function each(s,f){document.querySelectorAll(s).forEach(f)}
+if(window.fetch)fetch('https://adhub.digitalrandom.workers.dev/v1/site').then(function(r){return r.ok?r.json():null}).then(function(site){
+var c=site&&site.apps&&site.apps['dr-pulse'];if(!c)return;
+var f=c.file&&/^https:\/\//.test(c.file.url)?c.file:null;
+if(f){each('a.get',function(a){a.href=f.url});each('.v',function(v){v.textContent=f.version});var k=document.querySelector('code');if(f.sha256)k.textContent=f.sha256;else k.closest('details').remove();return}
+each('.got',function(e){e.remove()});
+each('a.get',function(a){var p=document.createElement('p');p.innerHTML='<b></b>';p.firstChild.textContent='You cannot download Pulse right now.';a.replaceWith(p)});
+var h=document.querySelectorAll('.pick p');if(h[1])h[1].remove();
+each('footer a[href$="/releases"]',function(a){a.remove()})
+}).catch(function(){})
 </script>
 </body>
 </html>
