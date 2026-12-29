@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pulse privacy</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="assets/pulse.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="band hero" style="padding-block:36px"><div style="max-width:1120px;margin:auto"><a href="index.html">Back to Pulse</a><h1 style="margin-top:18px">Privacy in Pulse 1.28</h1></div></header>
+<main class="band doc"><div class="in">
+<p><b>Pulse has no account and does not send your real GPS position to anyone.</b> It asks for the location permission because Android requires it for an app that sets a test location.</p>
+<h2 style="margin-top:36px">What leaves your device</h2>
+<ul>
+<li><b>To ipwho.is, and geojs.io as a backup:</b> your public IP address, as with any website you open, and the Pulse version. This finds your city and time zone.</li>
+<li><b>To AdHub, Digital Random's own service:</b> your public IP address and the word "dr-pulse", while Pulse is open on the screen. This asks whether Pulse is switched on. It can also fetch banner pictures that this version does not show.</li>
+<li><b>To your device's address service, usually Google:</b> up to four random points near that city. This checks that the test location is in the same city.</li>
+</ul>
+<h2 style="margin-top:36px">What stays on your device</h2>
+<p>The test location, the city, your choices and a scrambled code of the last IP address. Uninstalling Pulse deletes them.</p>
+<h2 style="margin-top:36px">Good to know</h2>
+<ul>
+<li><b>Digital Random can pause Pulse.</b> You then see a "paused" screen and the test location stops. Your settings stay. Without contact with the service, Pulse works again after seven days at most.</li>
+<li><b>The time zone helper is optional.</b> It uses Android's Accessibility permission to read and press buttons in the Settings app only. It checks which app is open so that it can wait or return to it. It stores and sends nothing from the screen.</li>
+<li><b>Ads and usage counting are off in this version.</b> If a later version turns them on, usage is counted only after you say yes, and this page will change first.</li>
+<li><b>This page and the download are on GitHub.</b> GitHub sees your visit, as any website does.</li>
+</ul>
+<p>A lawyer has not reviewed this page. Questions? <a href="https://github.com/digitalrandom2/pulse-download/issues">Ask here</a>. That page is public, so leave out personal details.</p>
+</div></main>
+</body>
+</html>
