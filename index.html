@@ -7,7 +7,7 @@
 <meta name="description" content="Pulse is a free Android app that gives your device a fixed test location near the city of your internet connection.">
 <meta name="claude:search" content="Download page for Digital Random Pulse, a free Android app that sets a fixed test location. It has a blue first screen with a picture of the app, separate downloads and install steps for phones and for PC emulators, safety advice and answers to common problems.">
 <link rel="icon" href="assets/pulse.png">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?2">
 </head>
 <body>
 <header class="band hero"><div class="in">
@@ -15,7 +15,7 @@
 <div class="brand"><img src="assets/icon.png" alt="">Digital Random</div>
 <h1>Pulse keeps your Android in one city</h1>
 <p>Pulse gives your device a fixed test location near the city of your internet connection. It is free and needs no account.</p>
-<div class="pick"><a class="get" href="#phone">Phone or tablet</a><a class="get" href="#emulator">Emulator on a PC</a></div>
+<div class="pick"><a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.28/Digital-Random-Pulse-1.28.apk" data-steps="phone">Download for phone or tablet</a><a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.28/Digital-Random-Pulse-1.28.apk" data-steps="emulator">Download for PC emulator</a></div>
 <small>Pulse 1.28. Android 6 or newer. About 2 MB.</small>
 </div>
 <div class="stage" role="img" aria-label="The Pulse screen with a fixed location in Chicago">
@@ -49,7 +49,8 @@
 <article id="phone">
 <h3>Phone or tablet</h3>
 <p>For a real Android device that you hold in your hand. You turn on a few permissions yourself. Root is not needed.</p>
-<a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.28/Digital-Random-Pulse-1.28.apk">Download for phone or tablet</a>
+<a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.28/Digital-Random-Pulse-1.28.apk" data-steps="phone">Download for phone or tablet</a>
+<p class="got" role="status" hidden>Your download should start now. If you see no question from your browser, open its <b>Downloads</b> list. If it warns about the file, choose <b>Keep</b>. Still nothing? Get the .apk file from the <a href="https://github.com/digitalrandom2/pulse-download/releases/tag/v1.28">Pulse 1.28 page on GitHub</a>.</p>
 <ol class="steps">
 <li><div><h4>Open the downloaded file</h4><p>If Android asks, allow your browser or file app to install apps. If you have Pulse 1.25 or older, uninstall it first.</p></div></li>
 <li><div><h4>Open Pulse and answer Android's questions</h4><p>They are about notifications, location and battery.</p></div></li>
@@ -61,7 +62,8 @@
 <article id="emulator">
 <h3>Emulator on a PC</h3>
 <p>For Android running in a window on your computer, such as LDPlayer or MuMu. With Root on, Pulse is made to set up its permissions by itself.</p>
-<a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.28/Digital-Random-Pulse-1.28.apk">Download for emulator</a>
+<a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.28/Digital-Random-Pulse-1.28.apk" data-steps="emulator">Download for emulator</a>
+<p class="got" role="status" hidden>Your download should start now. If you see no question from your browser, open its <b>Downloads</b> list. If it warns about the file, choose <b>Keep</b>. Still nothing? Get the .apk file from the <a href="https://github.com/digitalrandom2/pulse-download/releases/tag/v1.28">Pulse 1.28 page on GitHub</a>.</p>
 <ol class="steps">
 <li><div><h4>Turn on Root in the emulator</h4><p>Open the emulator's settings, turn on <b>Root</b> and restart the emulator. Root gives an app full control of the emulator, so allow it only for apps you trust.</p></div></li>
 <li><div><h4>Install the downloaded file</h4><p>Drag it onto the emulator window, or use the emulator's <b>Install APK</b> button. If you have Pulse 1.25 or older, uninstall it first.</p></div></li>
@@ -85,5 +87,11 @@
 </div></section>
 </main>
 <footer class="band" style="padding-block:24px"><div class="in"><a href="privacy.html">Privacy</a><a href="https://github.com/digitalrandom2/pulse-download/issues">Report a problem</a><a href="https://github.com/digitalrandom2/pulse-download/releases">All versions</a></div></footer>
+<script>
+// The link itself downloads the file. This only shows the matching steps and what to do if nothing seems to happen.
+document.querySelectorAll('[data-steps]').forEach(function(a){a.addEventListener('click',function(){
+var part=document.getElementById(a.dataset.steps);part.querySelector('.got').hidden=false;
+setTimeout(function(){part.scrollIntoView()},400)})})
+</script>
 </body>
 </html>
