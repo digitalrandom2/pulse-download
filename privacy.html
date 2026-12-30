@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<header class="band hero" style="padding-block:36px"><div style="max-width:1120px;margin:auto"><a href="index.html">Back to Pulse</a><h1 style="margin-top:18px">Privacy in Pulse 1.28</h1></div></header>
+<header class="band hero" style="padding-block:36px"><div style="max-width:1120px;margin:auto"><a href="index.html">Back to Pulse</a><h1 style="margin-top:18px">Privacy in Pulse</h1></div></header>
 <main class="band doc"><div class="in">
 <p><b>Pulse has no account and does not send your real GPS position to anyone.</b> It asks for the location permission because Android requires it for an app that sets a test location.</p>
 <h2 style="margin-top:36px">What leaves your device</h2>
@@ -17,14 +17,27 @@
 <li><b>To AdHub, Digital Random's own service:</b> your public IP address and the word "dr-pulse", while Pulse is open on the screen. This asks whether Pulse is switched on. It can also fetch banner pictures that this version does not show.</li>
 <li><b>To your device's address service, usually Google:</b> up to four random points near that city. This checks that the test location is in the same city.</li>
 </ul>
+<h2 style="margin-top:36px">Usage counting</h2>
+<p>From version 1.31, Pulse counts installations and use automatically from the first start. You can turn it off, and Pulse works the same without it. Version 1.28 counts nothing.</p>
+<p><b>This has changed.</b> This page used to say that Pulse would ask you before it counts. From version 1.31 it does not ask. If you do not want this, turn it off as described below, or stay on version 1.28.</p>
+<p>AdHub receives:</p>
+<ul>
+<li>a random number made only for Pulse, which the service keeps only in scrambled form</li>
+<li>when Pulse is opened and closed, and how long it is open on the screen</li>
+<li>the Pulse version, and whether it runs on a phone or an emulator</li>
+<li>that you used "Refresh location" or entered coordinates, never which location</li>
+<li>your approximate area (country, province and sometimes city), worked out from the internet connection. The IP address itself is not stored.</li>
+</ul>
+<p>Detailed records are kept for 90 days and daily figures for 400 days. Pulse never sends your real GPS position, test location, account, files or phone number.</p>
+<p><b>To stop:</b> tap <b>Usage counting</b> at the bottom of the Pulse screen and choose <b>Stop and delete</b>. Do this before you uninstall Pulse if you want the counted data deleted too.</p>
 <h2 style="margin-top:36px">What stays on your device</h2>
 <p>The test location, the city, your choices and a scrambled code of the last IP address. Uninstalling Pulse deletes them.</p>
 <h2 style="margin-top:36px">Good to know</h2>
 <ul>
 <li><b>Digital Random can pause Pulse.</b> You then see a "paused" screen and the test location stops. Your settings stay. Without contact with the service, Pulse works again after seven days at most.</li>
 <li><b>The time zone helper is optional.</b> It uses Android's Accessibility permission to read and press buttons in the Settings app only. It checks which app is open so that it can wait or return to it. It stores and sends nothing from the screen.</li>
-<li><b>Ads and usage counting are off in this version.</b> If a later version turns them on, usage is counted only after you say yes, and this page will change first.</li>
-<li><b>This page and the download are on GitHub.</b> GitHub sees your visit, as any website does. The download page also asks Digital Random's own service, which runs at Cloudflare, whether Pulse can be downloaded. We keep no record of your visit.</li>
+<li><b>Pulse shows no ads.</b> If a later version does, this page will change first.</li>
+<li><b>This page and the download are on GitHub.</b> GitHub sees your visit, as any website does, and counts how often the file is downloaded.</li>
 </ul>
 <p>A lawyer has not reviewed this page. Questions? <a href="https://github.com/digitalrandom2/pulse-download/issues">Ask here</a>. That page is public, so leave out personal details.</p>
 </div></main>
