@@ -15,8 +15,8 @@
 <div class="brand"><img src="assets/icon.png" alt="">Digital Random</div>
 <h1>Pulse keeps your Android in one city</h1>
 <p>Pulse gives your device a fixed test location near the city of your internet connection. It is free and needs no account.</p>
-<div class="pick"><a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.28/Digital-Random-Pulse-1.28.apk" data-steps="phone">Download for phone or tablet</a><a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.28/Digital-Random-Pulse-1.28.apk" data-steps="emulator">Download for PC emulator</a></div>
-<small>Pulse <span class="v">1.28</span>. Android 6 or newer. About 2 MB.</small>
+<div class="pick"><a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.31/Digital-Random-Pulse-1.31.apk" data-steps="phone">Download for phone or tablet</a><a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.31/Digital-Random-Pulse-1.31.apk" data-steps="emulator">Download for PC emulator</a></div>
+<small>Pulse <span class="v">1.31</span>. Android 6 or newer. About 2 MB.</small>
 </div>
 <div class="stage" role="img" aria-label="The Pulse screen with a fixed location in Chicago">
 <svg viewBox="0 0 900 900" fill="none" stroke="#fff" aria-hidden="true"><circle cx="450" cy="450" r="190" fill="#fff" fill-opacity=".10" stroke="none"/><circle cx="450" cy="450" r="290" fill="#fff" fill-opacity=".07" stroke="none"/><circle cx="450" cy="450" r="400" fill="#fff" fill-opacity=".05" stroke="none"/><circle cx="450" cy="450" r="290" stroke-opacity=".35" stroke-width="2"/><circle cx="450" cy="450" r="400" stroke-opacity=".22" stroke-width="2"/></svg>
@@ -41,6 +41,7 @@
 <div><h3>Starts again by itself</h3><p>After a restart, Pulse goes on once Android has started it. Until its notification shows, apps can see your real location.</p></div>
 </div>
 <p style="margin-top:28px">Android marks the location as simulated, and apps can see that. Some apps do not accept it, and some do not allow it in their rules.</p>
+<p>Pulse counts installations and use, and never sends your GPS position. You can turn this off in the app. <a href="privacy.html">See what is counted</a>.</p>
 </div></section>
 <section class="band" style="padding-top:0" id="download"><div class="in">
 <h2>Choose your device</h2>
@@ -49,7 +50,7 @@
 <article id="phone">
 <h3>Phone or tablet</h3>
 <p>For a real Android device that you hold in your hand. You turn on a few permissions yourself. Root is not needed.</p>
-<a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.28/Digital-Random-Pulse-1.28.apk" data-steps="phone">Download for phone or tablet</a>
+<a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.31/Digital-Random-Pulse-1.31.apk" data-steps="phone">Download for phone or tablet</a>
 <p class="got" role="status" hidden>Your download should start now. If you see no question from your browser, open its <b>Downloads</b> list. If it warns about the file, choose <b>Keep</b>. Still nothing? Get the .apk file from the <a href="https://github.com/digitalrandom2/pulse-download/releases">list of versions on GitHub</a>.</p>
 <ol class="steps">
 <li><div><h4>Open the downloaded file</h4><p>If Android asks, allow your browser or file app to install apps. If you have Pulse 1.25 or older, uninstall it first.</p></div></li>
@@ -62,7 +63,7 @@
 <article id="emulator">
 <h3>Emulator on a PC</h3>
 <p>For Android running in a window on your computer, such as LDPlayer or MuMu. With Root on, Pulse is made to set up its permissions by itself.</p>
-<a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.28/Digital-Random-Pulse-1.28.apk" data-steps="emulator">Download for emulator</a>
+<a class="get" href="https://github.com/digitalrandom2/pulse-download/releases/download/v1.31/Digital-Random-Pulse-1.31.apk" data-steps="emulator">Download for emulator</a>
 <p class="got" role="status" hidden>Your download should start now. If you see no question from your browser, open its <b>Downloads</b> list. If it warns about the file, choose <b>Keep</b>. Still nothing? Get the .apk file from the <a href="https://github.com/digitalrandom2/pulse-download/releases">list of versions on GitHub</a>.</p>
 <ol class="steps">
 <li><div><h4>Turn on Root in the emulator</h4><p>Open the emulator's settings, turn on <b>Root</b> and restart the emulator. Root gives an app full control of the emulator, so allow it only for apps you trust.</p></div></li>
@@ -70,20 +71,21 @@
 <li><div><h4>Open Pulse</h4><p>If the emulator asks for root access, allow it. If red buttons stay, check that Root is on and restart the emulator.</p></div></li>
 <li><div><h4>Wait for "Fixed mock location"</h4><p>Pulse shows your city, and other apps in the emulator can now receive it.</p></div></li>
 </ol>
-<p class="note">Version 1.28 has not been tested on LDPlayer or MuMu yet. If something does not work, please <a href="https://github.com/digitalrandom2/pulse-download/issues">report it</a>.</p>
+<p class="note">Version 1.31 has not been tested on LDPlayer or MuMu yet. If something does not work, please <a href="https://github.com/digitalrandom2/pulse-download/issues">report it</a>.</p>
 </article>
 </div>
 </div></section>
 <section class="band" style="padding-top:0"><div class="in">
 <h2>If you need help</h2>
 <details><summary>Android warns about the app or blocks it</summary><p>Pulse is not in Google Play, so Android can warn you or add extra steps. Do not turn off your device's protection. If it stays blocked, report the message you see with the link below.</p></details>
+<details><summary>How do I update Pulse?</summary><p>Install the new file over the old one. Android stops Pulse during an update, so apps can see your real location for some seconds. To avoid that, turn off <b>Location</b> in Android first. After the update, open Pulse and turn Location on again.</p></details>
 <details><summary>Android says "App not installed"</summary><p>An older Pulse is still there. Uninstall it, then open the file again. You need this only once.</p></details>
 <details><summary>Android says "Restricted setting"</summary><p>This can happen with the time zone helper on Android 13 or newer. Open App info for Pulse, tap the three dots and choose <b>Allow restricted settings</b>.</p></details>
 <details><summary>Pulse finds no city</summary><p>Try other Wi-Fi, or turn off your VPN, ad blocker or Private DNS for a moment.</p></details>
 <details><summary>I downloaded with the other button</summary><p>That is fine. It is the same file, so you do not need to download it again. Follow the steps for your device.</p></details>
 <details><summary>How do I remove Pulse?</summary><p>Tap <b>Stop</b> in the notification and uninstall the app. In Developer options, set the mock location app to <b>Nothing</b>.</p></details>
 <details><summary>Where has it been tested?</summary><p>On a Samsung tablet with Android 13, and on Google's Android 9 and 14 test emulators. LDPlayer and MuMu have not been tested with this version. Other devices can behave differently.</p></details>
-<details><summary>How do I check that the file is real?</summary><p>Download Pulse only from this page. The SHA-256 of version <span class="v">1.28</span> is<br><code>918f57f6b3fa2df5cbdb05fe534a51207867a0dde7effc33d16e939b07fc368d</code></p></details>
+<details><summary>How do I check that the file is real?</summary><p>Download Pulse only from this page. The SHA-256 of version <span class="v">1.31</span> is<br><code>cd4d01d5cff30fdef0b08bb1c13cdb7e775723d46dd11ae30cf1e8ec75b445f7</code></p></details>
 </div></section>
 </main>
 <footer class="band" style="padding-block:24px"><div class="in"><a href="privacy.html">Privacy</a><a href="https://github.com/digitalrandom2/pulse-download/issues">Report a problem</a><a href="https://github.com/digitalrandom2/pulse-download/releases">All versions</a></div></footer>
